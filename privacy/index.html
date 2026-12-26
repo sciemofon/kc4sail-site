@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Wersja wstępna polityki prywatności KC4SAIL dla członków klubów, trenerów, rodziców i opiekunów.">
+  <meta name="theme-color" content="#102640">
+  <title>Polityka prywatności v1.0 — KC4SAIL</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #102640;
+      --ink: #172f49;
+      --muted: #435b72;
+      --link: #174e82;
+      --pale: #eff5fb;
+      --line: #cddbe8;
+      font: 100%/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #fff; }
+    a { color: var(--link); text-underline-offset: .17em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: .18rem solid #946000; outline-offset: .22rem; }
+    .skip { position: absolute; inset: .5rem auto auto .5rem; transform: translateY(-180%); padding: .5rem; background: #fff; }
+    .skip:focus { transform: none; }
+    .wrap { max-width: 72rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 3rem); }
+    header { background: var(--navy); color: #fff; padding-block: clamp(2rem, 7vw, 4.5rem); }
+    .brand { display: block; font-size: 1.15rem; font-weight: 800; letter-spacing: .16em; }
+    header h1 { margin: .55rem 0 .45rem; line-height: 1.1; font-size: clamp(2.15rem, 6vw, 3.8rem); }
+    header p { margin: 0; color: #d9e8f7; }
+    .reading { max-width: 69ch; }
+    main.wrap { padding-block: clamp(1.3rem, 4vw, 2.7rem) 4rem; }
+    .notice, .quick { padding: clamp(1rem, 3vw, 1.55rem); border-radius: .75rem; background: var(--pale); border: 1px solid var(--line); }
+    .notice { border-inline-start: .3rem solid #395e84; margin-block-end: 1.15rem; }
+    .notice strong { display: block; }
+    .quick h2, .notice p { margin: 0; }
+    .quick p:last-child { margin-block-end: 0; }
+    .layout { display: grid; gap: 2rem; margin-block-start: 2.1rem; }
+    nav { align-self: start; padding: 1rem; background: #f7faff; border-radius: .75rem; border: 1px solid var(--line); }
+    nav h2 { margin: 0; font-size: 1.1rem; }
+    nav ul { list-style: none; margin: .55rem 0 0; padding: 0; }
+    nav a { display: block; padding-block: .32rem; }
+    section + section { border-block-start: 1px solid var(--line); margin-block-start: 1.75rem; padding-block-start: 1.35rem; }
+    section h2 { margin: 0 0 .5rem; line-height: 1.25; font-size: clamp(1.3rem, 3vw, 1.65rem); }
+    p { margin: .65rem 0; }
+    ul { padding-inline-start: 1.35rem; }
+    li + li { margin-block-start: .35rem; }
+    dl { margin: .9rem 0; }
+    dt { font-weight: 750; margin-block-start: .95rem; }
+    dd { margin: .15rem 0 0; }
+    footer { border-block-start: 1px solid var(--line); background: var(--pale); color: var(--muted); padding-block: 1.4rem; }
+    @media (min-width: 55rem) {
+      .layout { grid-template-columns: minmax(12rem, 15rem) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); }
+    }
+    @media print {
+      header, .notice, .quick, footer { background: #fff; color: #000; }
+      header p { color: #000; }
+      .skip, nav { display: none; }
+      .layout { display: block; }
+      section h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header id="gora">
+    <div class="wrap">
+      <strong class="brand">KC4SAIL</strong>
+      <h1>Polityka prywatności</h1>
+      <p>Wersja 1.0 · projekt z <time datetime="2026-12-26">26 grudnia 2026 r.</time></p>
+    </div>
+  </header>
+
+  <main class="wrap" id="tresc" tabindex="-1">
+    <aside class="notice reading" aria-label="Status dokumentu">
+      <strong>Wersja do weryfikacji przed publikacją</strong>
+      <p>Dokument opisuje funkcje rozpoznane w projekcie. Dane kontaktowe administratorów, podstawy prawne, okresy przechowywania, dostawcy i zasady usuwania wymagają potwierdzenia przed użyciem tej wersji jako obowiązującej polityki.</p>
+    </aside>
+    <aside class="quick reading" aria-labelledby="skrot">
+      <h2 id="skrot">Najważniejsze w skrócie</h2>
+      <p>KC4SAIL pomaga klubom organizować treningi i naukę. Trener może zapisać Twoją obecność i sprawdzić wyniki zadań, jeśli ma dostęp do Twojej grupy. Jeśli uczysz się z opiekunem, jego dostęp zależy od zweryfikowanych uprawnień.</p>
+      <p>Jeśli chcesz sprawdzić, poprawić lub usunąć dane, skontaktuj się z administratorem danych odpowiedzialnym za sprawę. Jeśli nie wiesz, do kogo się zwrócić, napisz na <a href="mailto:sail@kc4sea.com">sail@kc4sea.com</a>.</p>
+    </aside>
+    <div class="layout">
+      <nav aria-labelledby="menu">
+        <h2 id="menu">Spis treści</h2>
+        <ul>
+          <li><a href="#role">Kto odpowiada za dane</a></li>
+          <li><a href="#dane">Dane i cele</a></li>
+          <li><a href="#dzieci">Dzieci i opiekunowie</a></li>
+          <li><a href="#podstawy">Podstawy prawne</a></li>
+          <li><a href="#odbiorcy">Odbiorcy i przekazywanie</a></li>
+          <li><a href="#cookies">Cookies i pamięć urządzenia</a></li>
+          <li><a href="#retencja">Przechowywanie i usuwanie</a></li>
+          <li><a href="#prawa">Prawa i kontakt</a></li>
+        </ul>
+      </nav>
+      <article class="reading" aria-label="Polityka prywatności KC4SAIL">
+        <section id="role">
+          <h2>Kto odpowiada za dane</h2>
+          <p>Operatorem platformy KC4SAIL jest <strong>KC4SEA KRZYSZTOF CIEMNY</strong>, jednoosobowa działalność gospodarcza. Kontakt z operatorem <a href="mailto:sail@kc4sea.com">sail@kc4sea.com</a>.</p>
+          <p>KC4SAIL jest platformą przeznaczoną dla niezależnych klubów i organizacji. Dostęp do danych i funkcji poszczególnych organizacji zależy od przypisanych użytkownikom ról i uprawnień.</p>
+          <p>Jeśli klub określa, po co i w jaki sposób prowadzi ewidencję członków, treningów, zapisów lub wyników, jest administratorem danych w tym zakresie. Jeśli KC4SEA obsługuje te dane wyłącznie w imieniu klubu i według jego instrukcji, działa jako podmiot przetwarzający. KC4SEA jest administratorem dla tych czynności, których cele i istotne sposoby samodzielnie ustala. Dotyczyć to może części obsługi konta wspólnego dla klubów, bezpieczeństwa platformy lub kontaktu z operatorem. Konkretny podział wymaga potwierdzenia. Jeśli strony wspólnie określą cele i sposoby danej czynności, ustalą zakres odpowiedzialności jako współadministratorzy i udostępnią zasadniczą treść uzgodnień.</p>
+          <p>Przed publikacją należy uzupełnić dane identyfikacyjne i adresy administratorów, kontakt właściwego klubu oraz dane inspektora ochrony danych, jeśli został wyznaczony.</p>
+        </section>
+
+        <section id="dane">
+          <h2>Jakie dane są używane i po co</h2>
+          <dl>
+            <dt>Konto, zaproszenie i członkostwo</dt>
+            <dd>Imię i nazwisko lub nazwa konta, adres e-mail albo nazwa logowania, dane potrzebne do uwierzytelniania, informacja o weryfikacji adresu, przynależność do organizacji, grupy, role, status i ważność członkostwa pomagają rozpoznać użytkownika i ustalić jego dostęp. Model profilu przewiduje też pola telefonu, daty urodzenia, języka i strefy czasowej. Data urodzenia może służyć do sprawdzenia uprawnienia wiekowego w odpowiednich modułach. Zakres formularzy zależy od używanej funkcji.</dd>
+            <dt>Treningi i działalność klubu</dt>
+            <dd>Zapisy na wydarzenia, przydziały do grup, status frekwencji, terminy i historia korekt służą prowadzeniu zajęć i rozliczaniu uczestnictwa. W odpowiednich modułach kod obsługuje także zapisy na projekty, czas pracy i aktywności, rezerwacje sprzętu oraz zestawienia organizacyjne.</dd>
+            <dt>Sailing Academy</dt>
+            <dd>Przydziały, ukończenie lekcji, odpowiedzi, próby, wyniki, prace domowe, informacja zwrotna i oceny praktyczne służą prowadzeniu nauki. Moduły mogą obliczać postępy, punkty i odznaki. Jeśli użyta zostanie ocena symulacji, wyniki mogą uwzględniać zapis działań w ćwiczeniu. Trener odrębnie ocenia praktyczne umiejętności.</dd>
+            <dt>Komunikaty i oświadczenia</dt>
+            <dd>Moduł komunikatów klubowych obsługuje treść, wybranych odbiorców, stan przeczytania lub potwierdzenia oraz ustawienia powiadomień. Kod zawiera również moduł dokumentów i zgód. W zapisach tego modułu mogą wystąpić wersja dokumentu, moment i rodzaj decyzji oraz informacja o osobie, która działała za siebie albo w imieniu członka klubu. Dostępność tych modułów zależy od konfiguracji.</dd>
+            <dt>Zdjęcia i pliki</dt>
+            <dd>Kod umożliwia uprawnionym autorom przekazywanie materiałów edukacyjnych, w tym obrazów, przez moduł nauki. Osobny ekran demonstracyjny pozwala podejrzeć zdjęcie lokalnie w przeglądarce. Obsługa zdjęć profilowych wysyłanych na serwer, galerii zdjęć członków i publikowania wizerunku wymaga osobnego potwierdzenia. W sprawie użycia wizerunku skontaktuj się z klubem.</dd>
+            <dt>Dane techniczne i rejestry zdarzeń</dt>
+            <dd>W zależności od konfiguracji do utrzymania sesji, zabezpieczenia logowania i rozliczenia działań mogą służyć identyfikatory konta i sesji, adres IP, informacje o przeglądarce oraz czas i rodzaj zdarzenia. Uprawnione czynności klubowe, takie jak zmiana uprawnień lub frekwencji, mogą zostawić zapis autora, daty i zakresu zmiany.</dd>
+          </dl>
+          <p>Dane mogą pochodzić od Ciebie, od Twojego rodzica lub opiekuna, od klubu zapraszającego lub przydzielającego zajęcia oraz z czynności zapisanych podczas korzystania z platformy. Gdy administrator pozyskuje dane od innej osoby lub organizacji, przekazuje właściwą informację o źródle i kategoriach danych.</p>
+          <p>Potwierdzony zakres komunikacji obejmuje ogłoszenia i skrzynkę powiadomień. Czat między użytkownikami, dostarczanie powiadomień na urządzenia poza aplikacją i zakres dystrybucyjnej aplikacji mobilnej wymagają osobnego potwierdzenia. Wersja wstępna obejmuje kod platformy, w tym funkcje z osobnym włączeniem i elementy testowe.</p>
+        </section>
+
+        <section id="dzieci">
+          <h2>Dzieci i opiekunowie</h2>
+          <p>Projekt przewiduje profil dziecka bez własnego loginu i hasła oraz naukę pod nadzorem. Rodzic lub opiekun używa własnego konta. System rozróżnia osobę zalogowaną i dziecko, którego dotyczy zadanie. Dostęp opiekuna zależy od zweryfikowanej relacji, określonego celu i aktualności uprawnienia. W projekcie istnieje też techniczny zapis decyzji o przyznaniu, ograniczeniu lub cofnięciu uprawnienia.</p>
+          <p>Reguły potwierdzania wieku, uznawania opiekunów, przyjmowania dowodów i obsługi sporów wymagają zatwierdzenia przed użyciem z prawdziwymi danymi dzieci. Wymogi dotyczące zgody przy usługach oferowanych bezpośrednio dziecku stosuje się zgodnie z art. 8 RODO w przypadkach, w których przetwarzanie opiera się na zgodzie.</p>
+          <p><strong>Jeśli jesteś dzieckiem</strong>, możesz poprosić zaufanego dorosłego, żeby pomógł Ci zapytać o Twoje dane albo zgłosić błąd. W pierwszej wiadomości wystarczy nazwa klubu i opis sprawy. Dokumenty tożsamości i dane zdrowotne wymagają odrębnie wskazanego bezpiecznego kanału.</p>
+        </section>
+
+        <section id="podstawy">
+          <h2>Podstawy prawne i obowiązkowe dane</h2>
+          <p>Za wskazanie konkretnej podstawy dla każdego celu odpowiada jego administrator. Oddzielnie trzeba ustalić podstawy dla konta, członkostwa, organizacji treningów, nauki, kontaktu, bezpieczeństwa, komunikatów i celów opcjonalnych. W tej wersji przypisanie podstaw z art. 6 RODO oraz zakres ewentualnego prawnie uzasadnionego interesu wymagają zatwierdzenia. To samo dotyczy zakresu danych podawanych na podstawie umowy lub przepisów oraz skutków odmowy ich podania.</p>
+          <p>Dane potrzebne do rozpoznania konta i sprawdzenia dostępu są technicznie potrzebne do zalogowania się do części klubowej. Potwierdzenie otrzymania dokumentu, zaakceptowanie regulaminu i wyrażenie zgody są różnymi czynnościami.</p>
+          <p>Automatyczne obliczanie punktów oraz sprawdzanie wieku, roli i statusu członkostwa to funkcje techniczne. Zakres ewentualnych decyzji podejmowanych wyłącznie automatycznie, które wywołują skutki prawne lub podobnie istotnie wpływają na osobę, wymaga oceny dla faktycznego użycia platformy.</p>
+        </section>
+
+        <section id="odbiorcy">
+          <h2>Kto ma dostęp i gdzie trafiają dane</h2>
+          <p>Dane klubu są dostępne dla osób z odpowiednią rolą i zakresem działania w tej organizacji, na przykład trenera prowadzącego grupę, uprawnionego pracownika klubu albo zweryfikowanego opiekuna w zakresie jego uprawnień. Zakres ewentualnego dostępu wsparcia technicznego i dostawców wymaga potwierdzenia.</p>
+          <p>Uprawnione osoby mogą pobrać niektóre zestawienia klubowe oraz dane z kalendarza. Po pobraniu pliku lub dodaniu subskrypcji do zewnętrznego kalendarza kopia może znaleźć się w wybranej przez użytkownika usłudze. Adres subskrypcji należy chronić jak dane dostępowe. Cofnięcie subskrypcji odcina kolejne pobrania. Dalsza obsługa pobranych kopii zależy od ich odbiorcy.</p>
+          <p>Dostawcy hostingu aplikacji, poczty, obsługi technicznej, logowania zdarzeń i kopii zapasowych, rzeczywiste lokalizacje przetwarzania oraz ewentualne transfery poza Europejski Obszar Gospodarczy wymagają ustalenia dla wdrożenia. Informacja końcowa powinna wskazać odbiorców lub ich kategorie, a przy transferach zastosowaną podstawę i sposób uzyskania kopii zabezpieczeń.</p>
+          <p>Po umieszczeniu tej strony na GitHub Pages GitHub informuje o zapisywaniu adresu IP odwiedzających w celach bezpieczeństwa. Jest to informacja o hostingu strony polityki. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">Informacja o GitHub Pages</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Polityka prywatności GitHub</a>.</p>
+        </section>
+
+        <section id="cookies">
+          <h2>Cookies i pamięć przeglądarki</h2>
+          <p>Część internetowa korzysta z mechanizmu sesji i pliku cookie wspierającego ochronę formularzy i zapisów. W pamięci przeglądarki mogą pozostać ustawienia interfejsu, takie jak motyw, a w określonych widokach także ostatnio wybrany profil podopiecznego lub stan roboczy otwartej karty. Wylogowanie kończy sesję, a zapis ustawień lokalnych może pozostać na urządzeniu. Na wspólnym urządzeniu korzystaj z własnego profilu przeglądarki.</p>
+          <p>Ten plik HTML korzysta z lokalnych stylów osadzonych w dokumencie. Strona ma wyłącznie treść i linki. Ostateczny wykaz mechanizmów śledzących, cookies, dostawców i czasów przechowywania wymaga sprawdzenia dla faktycznie udostępnionej aplikacji i serwisu.</p>
+        </section>
+
+        <section id="retencja">
+          <h2>Jak długo dane są przechowywane i jak można je usunąć</h2>
+          <p>Okresy lub kryteria przechowywania kont, frekwencji, wyników, korespondencji, zgód, logów, plików i kopii zapasowych wymagają zatwierdzenia przez właściwego administratora. Przy ustalaniu tych zasad należy rozdzielić cel bieżącej obsługi, wymagane dalsze przechowywanie i usuwanie kopii. Czas wygaśnięcia sesji lub zaproszenia dotyczy dostępu, a harmonogram usuwania zapisów ustala się oddzielnie.</p>
+          <p>Zakres techniczny obejmuje cofnięcie dostępu, odwołanie sesji lub urządzenia w odpowiednich częściach projektu oraz zakończenie członkostwa. Te działania mogą pozostawić historyczne zapisy. Procedura trwałego usunięcia konta, zakres danych usuwanych lub przechowywanych i zasady dotyczące kopii wymagają potwierdzenia przed publikacją. Aby zgłosić sprawę dotyczącą usunięcia danych, skorzystaj z kontaktu opisanego poniżej.</p>
+        </section>
+
+        <section id="prawa">
+          <h2>Twoje prawa i kontakt</h2>
+          <p>W zależności od sytuacji możesz żądać dostępu i kopii swoich danych, ich sprostowania, usunięcia lub ograniczenia przetwarzania. Możesz wnieść sprzeciw, gdy przetwarzanie opiera się na interesie publicznym lub prawnie uzasadnionym interesie, a przy marketingu bezpośrednim sprzeciw przysługuje w każdym czasie. Prawo do przenoszenia dotyczy danych dostarczonych administratorowi, gdy przetwarzanie opiera się na zgodzie lub umowie i odbywa się automatycznie, na zasadach art. 20 RODO.</p>
+          <p>Jeśli podstawą danego celu jest zgoda, możesz ją wycofać w każdej chwili. W module dokumentów i zgód można skorzystać z funkcji wycofania w zakresie, w którym ją udostępniono. Możesz też zwrócić się do właściwego administratora. Wycofanie działa na przyszłość i nie zmienia legalności wcześniejszego przetwarzania opartego na zgodzie.</p>
+          <p>W sprawach klubowych zwróć się do administratora danych swojej organizacji. Jeśli nie wiesz, kto nim jest, lub sprawa dotyczy platformy, skontaktuj się z operatorem przez <a href="mailto:sail@kc4sea.com">sail@kc4sea.com</a>. Podaj nazwę klubu, jeśli sprawa go dotyczy, i napisz, z jakiego prawa chcesz skorzystać. Właściwy administrator może potrzebować potwierdzenia tożsamości albo umocowania opiekuna, jeśli zachodzą uzasadnione wątpliwości.</p>
+          <p>Masz prawo wnieść skargę do organu nadzorczego. W Polsce jest nim Prezes Urzędu Ochrony Danych Osobowych. <a href="https://uodo.gov.pl/pl/492/2464">Jak złożyć skargę do UODO</a>.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>KC4SAIL · KC4SEA KRZYSZTOF CIEMNY · <a href="mailto:sail@kc4sea.com">sail@kc4sea.com</a></p>
+      <p><a href="#gora">Wróć na górę</a></p>
+    </div>
+  </footer>
+</body>
+</html>
